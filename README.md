@@ -87,3 +87,5 @@ Because CropCUE is built as a self-contained bundle, judges and developers can r
 
 * SMS / WhatsApp bot alerts for farmers using basic feature phones.
 * Verified digital escrow and instant UPI settlement upon delivery confirmation.
+* Integration with live government e-NAM / Agmarknet mandi APIs for real-time price feeds.
+  
